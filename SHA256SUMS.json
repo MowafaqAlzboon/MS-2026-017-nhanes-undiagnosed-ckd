@@ -1,0 +1,16 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "56ad832afc15dc35a327ccd345804c936af4a306d79289c4c52282c2136c6fab",
+ "code/ckd_unaware.py": "03bf45e4acfcf0fd4ebd8421dcd2f97386c57391e3b6af0a7e54c0b14dbbd689",
+ "results/tables/S1_sensitivity.csv": "d2ba38ce0febe0cb10f1b3325c326049d0408924cda885993c5a4816499729dd",
+ "results/tables/S2_by_cycle.csv": "153c26160f4ff20a9ab9d3d0363b7d203a9f2ab57b56676eaefd1cd729a27198",
+ "results/tables/T0_flow.csv": "c25f7b65732e4911677c36566ab4c3d3597b9c0fa920256b8b1875c78c950dfa",
+ "results/tables/T0_run.json": "5b4cad6a099702b00c276e93f66f34756807f77ef8d2d2c648565623d45e15fe",
+ "results/tables/T1_characteristics.csv": "b735f69277070858d82ae56c89753658fafd0255b090886fa360655ebb38a59f",
+ "results/tables/T2_shares_by_group.csv": "6e7a1631d7c3226233afada932764ea316b4ccdd721736b95e0ab3cd54570e06",
+ "results/tables/T3_adjusted_odds_ratios.csv": "fb22f8252ff5a305f921385eb3527a56c59b76cf09a7bc3994596835821badac",
+ "results/tables/T3b_predictive_margins.csv": "9dd201ed7740df59a5885011d79a23ff1f232b03db342645549936d183d0d29c",
+ "results/tables/T4_targeted_rule_coverage.csv": "7bdfa0f8538ed83323b94547d23dcf59083b0e4d6b01dacb4881b65ca06cf546",
+ "results/tables/T5_stages.csv": "d02d23dae85d55df5bed23e6581fe907b36c8c42e3bedc020f5b6e808a6354e5",
+ "results/tables/T6_model_miss_rate_by_group.csv": "9a6298095c7b399b5aa9969be4f9a1e5a2c253c0d5f11cc093330995acdbdd47"
+}
